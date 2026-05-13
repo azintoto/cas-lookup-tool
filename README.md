@@ -1,5 +1,7 @@
 # 🔬 CAS Number Lookup Tool
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://name-to-casnumber.streamlit.app/)
+
 화합물 이름을 입력하면 **PubChem** 및 **NCI CIR** 데이터베이스를 통해 CAS 번호를 자동으로 검색해주는 Streamlit 웹앱입니다.
 
 ## 기능
@@ -24,4 +26,4 @@ streamlit run app.py
 
 ## Streamlit Cloud 배포
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+🌐 **[https://name-to-casnumber.streamlit.app/](https://name-to-casnumber.streamlit.app/)**
